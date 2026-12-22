@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:#222;background:#fff;font-weight:700}
+a{text-decoration:none;color:inherit}
+.demo-notice{background:#7a1f1f;color:#fff;text-align:center;padding:10px 16px;font-size:15px;line-height:1.5}
+.demo-notice a{color:#ffe873;text-decoration:underline}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 4vw;max-width:1400px;margin:auto}
+.brand{display:flex;align-items:center;gap:16px}
+.brand-mark{color:#14539e;font-family:"DFKai-SB","BiauKai",serif;font-size:24px;line-height:1.05}
+.brand-mark small{display:block;font-family:Arial,sans-serif;font-size:11px;letter-spacing:.2px}
+.system-name{color:#a97600;font-size:26px}
+nav{display:flex;gap:34px;font-size:18px}
+nav a:hover{color:#a97600}
+.banner{position:relative;min-height:430px;background:linear-gradient(#a8e6e0 0 62%,#f3e5b8 62% 100%);overflow:hidden}
+.banner svg.scene{position:absolute;inset:auto 0 0 0;width:100%;height:430px}
+.board{position:relative;z-index:2;width:min(760px,92vw);margin:54px auto 0;background:#fff3c4;border:5px solid #c89b3c;border-radius:22px;padding:24px 34px;display:grid;grid-template-columns:1fr 1.35fr;gap:34px;box-shadow:0 4px 14px #0002}
+.board h2{margin:0 0 14px;font-size:24px}
+.total{font-size:42px;color:#222}.total b{color:#e6003c}
+.project{display:flex;justify-content:space-between;gap:18px;padding:5px 0;font-size:19px}
+.project span:first-child{color:#e66a00}.project b{color:#e6003c}.project .full{color:#555}
+main{position:relative;z-index:3;width:min(1020px,94vw);margin:-72px auto 36px;background:#fff;border-radius:24px;box-shadow:0 6px 28px #0002;padding:34px 42px 42px}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:38px}
+.section-title{border-radius:9px;text-align:center;font-size:23px;padding:13px;margin:8px 0 8px}
+.yellow{background:#ffe873}.blue{background:#a9d6f5}.orange{background:#ffc08a}
+.menu a{display:block;text-align:center;font-size:20px;padding:17px 8px;border-bottom:1px dashed #ccc}
+.menu.gold a{color:#a97600}.menu.steel a{color:#3d6e9e}
+.menu a:hover{background:#fff8dd}
+.card-title{background:#ffe873;border-radius:9px;text-align:center;font-size:24px;padding:14px;margin-bottom:24px}
+.intro{text-align:center;font-size:18px;line-height:1.7}
+form{max-width:620px;margin:26px auto 0}
+.field{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:16px;margin:18px 0}
+.field label{text-align:right;font-size:18px}
+.field input{height:48px;border:1px solid #bbb;border-radius:9px;padding:0 14px;font-size:17px;background:#f7f7f7}
+button,.choice{display:block;width:min(420px,100%);margin:26px auto 0;border:0;border-radius:999px;background:#ff7a00;color:#fff;text-align:center;font-size:20px;font-weight:700;padding:15px 20px}
+button:disabled{background:#bbb;cursor:not-allowed}
+.choice{background:#fff3c4;color:#333;border:1px solid #e3cf8a;border-radius:14px;width:100%}
+.choice:hover{background:#ffe873}
+.links{text-align:center;margin-top:22px}.links a{color:#14539e;margin:0 14px}
+.related{text-align:center;margin-top:34px;line-height:2}.related a{color:#14539e;margin:0 12px}
+.snapshot{text-align:center;color:#666;font-size:14px;margin-top:18px}
+footer{text-align:center;color:#666;padding:8px 16px 38px}
+@media(max-width:760px){
+ header{height:auto;padding:16px;align-items:flex-start;gap:14px}.system-name{font-size:20px}.brand-mark{font-size:19px}
+ nav{gap:16px;font-size:16px;flex-wrap:wrap;justify-content:flex-end}
+ .banner{min-height:520px}.board{grid-template-columns:1fr;margin-top:28px;padding:20px}
+ main{padding:24px 18px 32px;margin-top:-54px}.columns{grid-template-columns:1fr}
+ .field{grid-template-columns:1fr}.field label{text-align:left}
+}
